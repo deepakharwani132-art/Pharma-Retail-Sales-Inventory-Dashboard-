@@ -7,10 +7,10 @@ import plotly.express as px
 # -----------------------------
 @st.cache_data
 def load_data():
-    sales = pd.read_csv('data/sales.csv')
-    products = pd.read_csv('data/products.csv')
-    inventory = pd.read_csv('data/inventory.csv')
-    suppliers = pd.read_csv('data/suppliers.csv')
+    sales = pd.read_csv('sales.csv')
+    products = pd.read_csv('products.csv')
+    inventory = pd.read_csv('inventory.csv')
+    suppliers = pd.read_csv('suppliers.csv')
     return sales, products, inventory, suppliers
 
 sales, products, inventory, suppliers = load_data()
@@ -157,4 +157,5 @@ if has_stock:
 st.subheader("Suppliers Overview 🤝")
 supplier_sales = filtered.groupby("supplier name")["total price"].sum().sort_values(ascending=False).reset_index()
 fig5 = px.bar(supplier_sales, x="supplier name", y="total price", title="Revenue by Supplier")
+
 st.plotly_chart(fig5, use_container_width=True)
