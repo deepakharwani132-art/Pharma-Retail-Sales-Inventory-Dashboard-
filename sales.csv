@@ -1,0 +1,221 @@
+Medicine ID,Medicine Name,Sales,Date,Quantity Sold,Unit Price,Branch,Total
+MED012,Calcium Tablets,2800,1/13/2025,70,40,Hyderabad,2800
+MED004,Cetirizine,5520,1/2/2025,92,60,Quetta,5520
+MED011,Antacid,2905,2/27/2025,83,35,Quetta,2905
+MED010,Aspirin,1275,2/15/2025,17,75,Lahore,1275
+MED005,Azithromycin,3600,1/14/2025,48,75,Hyderabad,3600
+MED009,Pain Relief Balm,1530,2/22/2025,51,30,Peshawar,1530
+MED015,ORS Solution,2250,2/17/2025,90,25,Peshawar,2250
+MED013,Zinc Supplement,2580,1/2/2025,43,60,Karachi,2580
+MED009,Pain Relief Balm,840,1/10/2025,21,40,Karachi,840
+MED005,Azithromycin,1700,1/28/2025,17,100,Quetta,1700
+MED007,Multivitamin,5340,2/8/2025,89,60,Hyderabad,5340
+MED005,Azithromycin,4160,1/31/2025,52,80,Lahore,4160
+MED014,Loratadine,1400,2/10/2025,56,25,Islamabad,1400
+MED013,Zinc Supplement,7080,1/8/2025,59,120,Peshawar,7080
+MED011,Antacid,1470,1/8/2025,49,30,Karachi,1470
+MED010,Aspirin,600,2/14/2025,24,25,Hyderabad,600
+MED002,Ibuprofen,7280,1/15/2025,91,80,Peshawar,7280
+MED005,Azithromycin,7050,1/23/2025,94,75,Hyderabad,7050
+MED010,Aspirin,850,2/14/2025,17,50,Lahore,850
+MED013,Zinc Supplement,1350,1/19/2025,54,25,Islamabad,1350
+MED009,Pain Relief Balm,1260,1/17/2025,63,20,Quetta,1260
+MED006,Vitamin C,3640,1/22/2025,91,40,Lahore,3640
+MED009,Pain Relief Balm,1900,1/4/2025,19,100,Karachi,1900
+MED011,Antacid,2700,2/20/2025,54,50,Lahore,2700
+MED015,ORS Solution,5200,2/13/2025,65,80,Peshawar,5200
+MED002,Ibuprofen,2850,2/7/2025,57,50,Karachi,2850
+MED013,Zinc Supplement,1500,1/14/2025,50,30,Karachi,1500
+MED013,Zinc Supplement,440,2/1/2025,11,40,Karachi,440
+MED007,Multivitamin,3600,2/16/2025,90,40,Peshawar,3600
+MED011,Antacid,1120,1/7/2025,28,40,Lahore,1120
+MED015,ORS Solution,2925,3/1/2025,39,75,Peshawar,2925
+MED009,Pain Relief Balm,3760,2/3/2025,94,40,Lahore,3760
+MED010,Aspirin,1075,2/9/2025,43,25,Peshawar,1075
+MED014,Loratadine,1320,2/27/2025,66,20,Quetta,1320
+MED005,Azithromycin,4920,2/21/2025,82,60,Lahore,4920
+MED014,Loratadine,1150,2/12/2025,46,25,Lahore,1150
+MED009,Pain Relief Balm,7440,1/17/2025,93,80,Karachi,7440
+MED003,Amoxicillin,7080,1/19/2025,59,120,Peshawar,7080
+MED007,Multivitamin,1480,2/15/2025,37,40,Peshawar,1480
+MED012,Calcium Tablets,2680,1/17/2025,67,40,Islamabad,2680
+MED007,Multivitamin,1120,1/29/2025,56,20,Peshawar,1120
+MED004,Cetirizine,460,2/3/2025,23,20,Islamabad,460
+MED006,Vitamin C,1450,1/11/2025,29,50,Islamabad,1450
+MED006,Vitamin C,1350,2/12/2025,18,75,Hyderabad,1350
+MED005,Azithromycin,5340,2/11/2025,89,60,Karachi,5340
+MED011,Antacid,3600,2/25/2025,72,50,Quetta,3600
+MED007,Multivitamin,7425,2/25/2025,99,75,Peshawar,7425
+MED013,Zinc Supplement,2640,1/21/2025,66,40,Lahore,2640
+MED013,Zinc Supplement,1840,1/6/2025,23,80,Lahore,1840
+MED011,Antacid,4000,1/15/2025,50,80,Hyderabad,4000
+MED012,Calcium Tablets,5760,1/28/2025,72,80,Quetta,5760
+MED006,Vitamin C,3375,1/12/2025,45,75,Quetta,3375
+MED011,Antacid,2400,1/27/2025,32,75,Karachi,2400
+MED010,Aspirin,1340,1/2/2025,67,20,Karachi,1340
+MED006,Vitamin C,300,2/13/2025,15,20,Islamabad,300
+MED005,Azithromycin,4600,1/28/2025,46,100,Peshawar,4600
+MED010,Aspirin,2225,1/21/2025,89,25,Hyderabad,2225
+MED009,Pain Relief Balm,4000,2/15/2025,80,50,Hyderabad,4000
+MED015,ORS Solution,3360,2/22/2025,42,80,Islamabad,3360
+MED012,Calcium Tablets,2100,2/16/2025,84,25,Hyderabad,2100
+MED011,Antacid,4720,2/6/2025,59,80,Karachi,4720
+MED014,Loratadine,2800,2/2/2025,28,100,Hyderabad,2800
+MED009,Pain Relief Balm,700,1/4/2025,28,25,Peshawar,700
+MED001,Paracetamol,925,1/3/2025,37,25,Islamabad,925
+MED002,Ibuprofen,1980,2/2/2025,99,20,Islamabad,1980
+MED001,Paracetamol,1500,1/22/2025,75,20,Hyderabad,1500
+MED002,Ibuprofen,3280,2/25/2025,41,80,Lahore,3280
+MED007,Multivitamin,930,2/24/2025,31,30,Karachi,930
+MED006,Vitamin C,3040,2/25/2025,38,80,Hyderabad,3040
+MED011,Antacid,850,2/23/2025,34,25,Quetta,850
+MED012,Calcium Tablets,5520,1/29/2025,92,60,Peshawar,5520
+MED002,Ibuprofen,4400,1/23/2025,88,50,Karachi,4400
+MED012,Calcium Tablets,5025,2/9/2025,67,75,Karachi,5025
+MED002,Ibuprofen,1225,2/26/2025,49,25,Peshawar,1225
+MED006,Vitamin C,1800,2/1/2025,60,30,Hyderabad,1800
+MED003,Amoxicillin,2310,1/12/2025,77,30,Karachi,2310
+MED008,Cough Syrup,650,1/3/2025,26,25,Lahore,650
+MED005,Azithromycin,5300,1/29/2025,53,100,Hyderabad,5300
+MED008,Cough Syrup,1400,2/6/2025,70,20,Quetta,1400
+MED014,Loratadine,5400,2/15/2025,90,60,Quetta,5400
+MED013,Zinc Supplement,525,2/20/2025,15,35,Peshawar,525
+MED004,Cetirizine,4200,1/26/2025,56,75,Quetta,4200
+MED006,Vitamin C,1100,1/2/2025,11,100,Peshawar,1100
+MED002,Ibuprofen,1600,2/24/2025,16,100,Karachi,1600
+MED005,Azithromycin,3840,1/7/2025,48,80,Quetta,3840
+MED010,Aspirin,4700,1/22/2025,47,100,Karachi,4700
+MED009,Pain Relief Balm,2640,2/11/2025,88,30,Hyderabad,2640
+MED008,Cough Syrup,1890,2/26/2025,54,35,Lahore,1890
+MED003,Amoxicillin,1160,1/22/2025,29,40,Peshawar,1160
+MED013,Zinc Supplement,4725,2/23/2025,63,75,Hyderabad,4725
+MED012,Calcium Tablets,945,1/16/2025,27,35,Hyderabad,945
+MED006,Vitamin C,2520,2/17/2025,42,60,Lahore,2520
+MED010,Aspirin,4800,1/17/2025,80,60,Islamabad,4800
+MED003,Amoxicillin,10440,1/16/2025,87,120,Lahore,10440
+MED007,Multivitamin,2765,2/12/2025,79,35,Quetta,2765
+MED014,Loratadine,7920,1/22/2025,66,120,Karachi,7920
+MED001,Paracetamol,1575,2/3/2025,45,35,Karachi,1575
+MED014,Loratadine,1200,1/10/2025,20,60,Islamabad,1200
+MED011,Antacid,7200,2/27/2025,72,100,Lahore,7200
+MED004,Cetirizine,4200,1/27/2025,84,50,Hyderabad,4200
+MED011,Antacid,1600,1/16/2025,80,20,Hyderabad,1600
+MED001,Paracetamol,840,2/15/2025,14,60,Lahore,840
+MED005,Azithromycin,2010,2/22/2025,67,30,Quetta,2010
+MED003,Amoxicillin,3600,1/9/2025,36,100,Karachi,3600
+MED004,Cetirizine,5520,2/4/2025,46,120,Peshawar,5520
+MED003,Amoxicillin,5600,1/24/2025,70,80,Quetta,5600
+MED015,ORS Solution,725,1/5/2025,29,25,Karachi,725
+MED002,Ibuprofen,325,1/16/2025,13,25,Lahore,325
+MED014,Loratadine,1560,1/5/2025,13,120,Lahore,1560
+MED008,Cough Syrup,1560,1/31/2025,26,60,Quetta,1560
+MED008,Cough Syrup,2275,2/13/2025,91,25,Lahore,2275
+MED013,Zinc Supplement,3500,2/6/2025,35,100,Peshawar,3500
+MED012,Calcium Tablets,1580,2/8/2025,79,20,Peshawar,1580
+MED009,Pain Relief Balm,2765,1/24/2025,79,35,Islamabad,2765
+MED012,Calcium Tablets,3600,1/17/2025,30,120,Peshawar,3600
+MED012,Calcium Tablets,8800,2/25/2025,88,100,Karachi,8800
+MED015,ORS Solution,6825,2/17/2025,91,75,Peshawar,6825
+MED003,Amoxicillin,1380,2/20/2025,23,60,Peshawar,1380
+MED011,Antacid,400,2/5/2025,10,40,Hyderabad,400
+MED002,Ibuprofen,5100,1/11/2025,68,75,Karachi,5100
+MED003,Amoxicillin,2280,2/3/2025,57,40,Lahore,2280
+MED012,Calcium Tablets,4440,2/26/2025,37,120,Quetta,4440
+MED004,Cetirizine,3540,1/2/2025,59,60,Hyderabad,3540
+MED011,Antacid,1400,2/8/2025,56,25,Hyderabad,1400
+MED002,Ibuprofen,1340,2/12/2025,67,20,Peshawar,1340
+MED007,Multivitamin,2150,2/19/2025,43,50,Islamabad,2150
+MED003,Amoxicillin,6600,1/15/2025,55,120,Islamabad,6600
+MED007,Multivitamin,1900,1/28/2025,76,25,Lahore,1900
+MED008,Cough Syrup,2660,1/4/2025,76,35,Karachi,2660
+MED006,Vitamin C,6750,1/6/2025,90,75,Lahore,6750
+MED004,Cetirizine,1320,1/28/2025,11,120,Quetta,1320
+MED006,Vitamin C,780,2/12/2025,39,20,Karachi,780
+MED010,Aspirin,300,1/20/2025,10,30,Karachi,300
+MED015,ORS Solution,1050,1/22/2025,21,50,Quetta,1050
+MED013,Zinc Supplement,1890,2/2/2025,63,30,Hyderabad,1890
+MED002,Ibuprofen,8160,2/10/2025,68,120,Islamabad,8160
+MED001,Paracetamol,3825,2/3/2025,51,75,Peshawar,3825
+MED001,Paracetamol,1160,2/1/2025,29,40,Lahore,1160
+MED001,Paracetamol,1780,1/21/2025,89,20,Karachi,1780
+MED006,Vitamin C,1000,2/11/2025,10,100,Quetta,1000
+MED002,Ibuprofen,2475,1/25/2025,99,25,Lahore,2475
+MED006,Vitamin C,500,2/19/2025,20,25,Lahore,500
+MED009,Pain Relief Balm,1200,1/26/2025,48,25,Lahore,1200
+MED010,Aspirin,1440,2/25/2025,48,30,Hyderabad,1440
+MED005,Azithromycin,280,1/26/2025,14,20,Hyderabad,280
+MED008,Cough Syrup,550,1/4/2025,22,25,Lahore,550
+MED012,Calcium Tablets,880,2/22/2025,44,20,Hyderabad,880
+MED001,Paracetamol,8160,2/10/2025,68,120,Peshawar,8160
+MED004,Cetirizine,1520,1/26/2025,38,40,Karachi,1520
+MED014,Loratadine,960,1/22/2025,12,80,Quetta,960
+MED011,Antacid,880,2/7/2025,44,20,Islamabad,880
+MED008,Cough Syrup,3300,1/26/2025,33,100,Karachi,3300
+MED012,Calcium Tablets,1750,2/17/2025,70,25,Karachi,1750
+MED001,Paracetamol,2350,1/6/2025,94,25,Quetta,2350
+MED012,Calcium Tablets,6000,1/6/2025,50,120,Peshawar,6000
+MED007,Multivitamin,2520,1/1/2025,42,60,Lahore,2520
+MED008,Cough Syrup,1650,1/12/2025,66,25,Hyderabad,1650
+MED012,Calcium Tablets,960,2/28/2025,32,30,Islamabad,960
+MED007,Multivitamin,760,1/5/2025,19,40,Islamabad,760
+MED015,ORS Solution,1400,1/25/2025,14,100,Karachi,1400
+MED013,Zinc Supplement,3400,2/10/2025,68,50,Peshawar,3400
+MED007,Multivitamin,7040,2/26/2025,88,80,Quetta,7040
+MED015,ORS Solution,1320,2/16/2025,11,120,Islamabad,1320
+MED003,Amoxicillin,9000,2/18/2025,90,100,Peshawar,9000
+MED005,Azithromycin,1380,2/23/2025,69,20,Islamabad,1380
+MED012,Calcium Tablets,1080,1/3/2025,54,20,Peshawar,1080
+MED007,Multivitamin,10200,1/24/2025,85,120,Peshawar,10200
+MED002,Ibuprofen,6075,2/22/2025,81,75,Islamabad,6075
+MED004,Cetirizine,880,1/20/2025,11,80,Quetta,880
+MED009,Pain Relief Balm,8000,1/24/2025,100,80,Peshawar,8000
+MED009,Pain Relief Balm,2680,2/16/2025,67,40,Hyderabad,2680
+MED003,Amoxicillin,1300,1/31/2025,52,25,Karachi,1300
+MED012,Calcium Tablets,1820,2/20/2025,52,35,Lahore,1820
+MED006,Vitamin C,2625,1/14/2025,75,35,Lahore,2625
+MED010,Aspirin,5640,1/29/2025,47,120,Karachi,5640
+MED014,Loratadine,360,3/1/2025,18,20,Karachi,360
+MED015,ORS Solution,1500,1/9/2025,20,75,Quetta,1500
+MED009,Pain Relief Balm,2100,2/13/2025,70,30,Quetta,2100
+MED014,Loratadine,1200,1/16/2025,20,60,Hyderabad,1200
+MED014,Loratadine,2320,3/1/2025,58,40,Lahore,2320
+MED009,Pain Relief Balm,7125,2/23/2025,95,75,Quetta,7125
+MED004,Cetirizine,1120,2/11/2025,14,80,Lahore,1120
+MED005,Azithromycin,800,1/28/2025,20,40,Quetta,800
+MED006,Vitamin C,5580,2/9/2025,93,60,Karachi,5580
+MED015,ORS Solution,3185,2/27/2025,91,35,Lahore,3185
+MED001,Paracetamol,330,2/28/2025,11,30,Quetta,330
+MED014,Loratadine,2450,2/8/2025,49,50,Lahore,2450
+MED010,Aspirin,700,1/3/2025,28,25,Islamabad,700
+MED014,Loratadine,3800,2/12/2025,95,40,Hyderabad,3800
+MED012,Calcium Tablets,2760,2/26/2025,92,30,Quetta,2760
+MED011,Antacid,260,2/28/2025,13,20,Karachi,260
+MED012,Calcium Tablets,6825,1/31/2025,91,75,Peshawar,6825
+MED007,Multivitamin,11760,1/6/2025,98,120,Hyderabad,11760
+MED009,Pain Relief Balm,5160,2/20/2025,43,120,Peshawar,5160
+MED005,Azithromycin,2760,3/1/2025,46,60,Lahore,2760
+MED011,Antacid,750,1/23/2025,25,30,Karachi,750
+MED011,Antacid,300,1/18/2025,10,30,Lahore,300
+MED014,Loratadine,1020,1/21/2025,17,60,Peshawar,1020
+MED008,Cough Syrup,1410,1/28/2025,47,30,Hyderabad,1410
+MED010,Aspirin,1500,2/15/2025,60,25,Lahore,1500
+MED003,Amoxicillin,2460,2/21/2025,82,30,Hyderabad,2460
+MED002,Ibuprofen,1620,1/24/2025,81,20,Peshawar,1620
+MED001,Paracetamol,320,1/13/2025,16,20,Peshawar,320
+MED014,Loratadine,1890,1/25/2025,63,30,Islamabad,1890
+MED006,Vitamin C,3600,1/13/2025,36,100,Islamabad,3600
+MED007,Multivitamin,3075,1/12/2025,41,75,Islamabad,3075
+MED015,ORS Solution,11640,1/1/2025,97,120,Hyderabad,11640
+MED002,Ibuprofen,2750,1/25/2025,55,50,Hyderabad,2750
+MED004,Cetirizine,1150,1/31/2025,23,50,Karachi,1150
+MED003,Amoxicillin,1360,2/1/2025,68,20,Islamabad,1360
+MED003,Amoxicillin,3480,1/16/2025,87,40,Lahore,3480
+MED008,Cough Syrup,6450,2/7/2025,86,75,Karachi,6450
+MED008,Cough Syrup,3600,1/27/2025,30,120,Hyderabad,3600
+MED003,Amoxicillin,2275,2/23/2025,65,35,Hyderabad,2275
+MED002,Ibuprofen,2380,2/5/2025,68,35,Karachi,2380
+MED002,Ibuprofen,1150,2/27/2025,23,50,Karachi,1150
+MED004,Cetirizine,5900,1/16/2025,59,100,Peshawar,5900
+MED013,Zinc Supplement,1820,2/8/2025,52,35,Peshawar,1820
+MED013,Zinc Supplement,920,2/19/2025,46,20,Quetta,920
+MED012,Calcium Tablets,7440,2/6/2025,62,120,Quetta,7440

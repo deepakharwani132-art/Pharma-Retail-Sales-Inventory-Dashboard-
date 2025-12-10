@@ -1,0 +1,13 @@
+Medicine ID,Medicine Name,Category,Brand,Cost Price,Supplier ID
+MED001,Paracetamol,Pain Relief,Getz Pharma,18,SUP001
+MED002,Ibuprofen,Pain Relief,GSK,35,SUP002
+MED003,Amoxicillin,Antibiotic,Searle,22,SUP003
+MED004,Cetirizine,Allergy,Sami Pharma,10,SUP001
+MED005,Metformin,Diabetes,Martin Dow,25,SUP004
+MED006,Azithromycin,Antibiotic,Hilton Pharma,55,SUP003
+MED007,Vitamin C,Supplement,Nutrifactor,12,SUP005
+MED008,Cough Syrup,Cold & Flu,Abbott,40,SUP006
+MED009,Insulin,Diabetes,Novo Nordisk,120,SUP004
+MED010,Aspirin,Pain Relief,Bayer,15,SUP002
+MED011,Antacid,Digestive,GSK,8,SUP001
+MED012,Calcium Tablets,Supplement,Nutrifactor,20,SUP005
